@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* This is how you load your local plugin in v4 */
+@config "../tailwind.config.js";
