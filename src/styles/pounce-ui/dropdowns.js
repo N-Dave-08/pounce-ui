@@ -13,7 +13,7 @@ module.exports = {
     /* Glassmorphism Core */
     backgroundColor: "rgba(249, 247, 247, 0.8)",
     backdropFilter: "blur(12px)",
-    WebkitBackdropFilter: "blur(12px)", // Safari support
+    WebkitBackdropFilter: "blur(12px)",
     borderRadius: "1rem",
     border: "1px solid rgba(255, 255, 255, 0.3)",
     padding: "0.5rem",
@@ -22,7 +22,8 @@ module.exports = {
     /* The Blurring Transition State */
     visibility: "hidden",
     opacity: "0",
-    filter: "blur(12px)", // Elements inside start blurred
+    // Elements inside start blurred
+    filter: "blur(12px)",
     transform: "translateY(-10px) scale(0.95)",
     pointerEvents: "none",
     transition: "all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)",
@@ -32,7 +33,8 @@ module.exports = {
   ".dropdown:focus-within .dropdown-content": {
     visibility: "visible",
     opacity: "1",
-    filter: "blur(0px)", // Clears the blur on open
+    // Clears the blur on open
+    filter: "blur(0px)",
     transform: "translateY(0) scale(1)",
     pointerEvents: "auto",
   },

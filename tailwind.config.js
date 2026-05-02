@@ -1,6 +1,5 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  // 1. Scanning paths for your projects (like WatchTrackr or freelance work)
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
 
   theme: {
@@ -17,7 +16,5 @@ module.exports = {
     },
   },
 
-  // 2. Activation of your modular UI library
-  // This points to the index.js that consolidates base, buttons, dropdowns, and cards.
   plugins: [require("./src/styles/pounce-ui/index.js")],
 };
