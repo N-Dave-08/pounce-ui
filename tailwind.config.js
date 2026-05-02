@@ -1,18 +1,23 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  // 1. Content tells Tailwind which files to scan for class names
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}", // Useful if you add JS components later
-  ],
+  // 1. Scanning paths for your projects (like WatchTrackr or freelance work)
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
 
   theme: {
     extend: {
-      // You can add default theme overrides here if your
-      // UI library requires specific brand colors or fonts.
+      colors: {
+        danger: "var(--pounce-danger)",
+        primary: "var(--pounce-primary)",
+        secondary: "var(--pounce-secondary)",
+        accent: "var(--pounce-accent)",
+        info: "var(--pounce-info)",
+        success: "var(--pounce-success)",
+        warning: "var(--pounce-warning)",
+      },
     },
   },
 
-  // 2. This is where your UI library is "activated"
-  plugins: [require("./plugin.js")],
+  // 2. Activation of your modular UI library
+  // This points to the index.js that consolidates base, buttons, dropdowns, and cards.
+  plugins: [require("./src/styles/pounce-ui/index.js")],
 };

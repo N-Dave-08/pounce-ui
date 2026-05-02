@@ -2,3 +2,18 @@
 
 /* This is how you load your local plugin in v4 */
 @config "../tailwind.config.js";
+
+:root {
+  /* Color Hunt Palette: https://colorhunt.co/palette/f9f7f7dbe2ef3f72af112d4e */
+  --pounce-bg: #f9f7f7; /* Lightest - Page Background */
+  --pounce-surface: #dbe2ef; /* Soft Gray - Button Defaults / Inactive */
+  --pounce-primary: #3f72af; /* Soft Blue - Primary Actions */
+  --pounce-dark: #112d4e; /* Deep Navy - Text / Headers */
+
+  --pounce-secondary: #748da6; /* Muted Blue-Gray */
+  --pounce-accent: #9cadce; /* Soft Lavender Blue */
+  --pounce-success: #7fb77e; /* Sage Green */
+  --pounce-warning: #ffc947; /* Soft Amber */
+  --pounce-danger: #d9534f; /* Muted Coral Red */
+  --pounce-info: #5bc0de; /* Sky Blue */
+}
